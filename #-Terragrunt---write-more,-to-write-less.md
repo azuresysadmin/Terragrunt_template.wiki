@@ -1,7 +1,3 @@
-# Terragrunt - write more, to write less
-
-### Disclaimer: I recently begun using Terragrunt and I am still a novice. I created this repository to learn, but at the same time it might be useful for someone else. I am not saying that this is the optimal way of working, but it is how I am using the tool, for now. It will be continuously updated. 
-
 ## 1. Why Terragrunt?
 Terragrunt is a wrapper for Terraform, that sort of modifies the way you'd normally define a deployment. The whole concept of Terragrunt is the term "DRY", i.e *"Don't repeat yourself"*. <br> You define a good parent configuration, that you can re-use for any environment.
 
